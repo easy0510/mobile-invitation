@@ -1125,14 +1125,6 @@
           img.loading = 'lazy';
           button.appendChild(img);
 
-          if (index === 5 && extraCount > 0) {
-            const more = document.createElement('span');
-            more.className = 'gallery-more-count';
-            more.setAttribute('aria-hidden', 'true');
-            more.textContent = `+${extraCount}`;
-            button.appendChild(more);
-            button.setAttribute('aria-label', `사진 ${index + 1} 크게 보기, 사진 ${extraCount}장 더 보기`);
-          }
 
           button.addEventListener('click', () => {
             showGalleryImage(index);
