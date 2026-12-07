@@ -1110,10 +1110,9 @@
           }));
 
         galleryGrid.replaceChildren();
-        const visibleCount = Math.min(galleryItems.length, 6);
-        const extraCount = Math.max(galleryItems.length - 6, 0);
 
-        for (let index = 0; index < visibleCount; index += 1) {
+
+        for (let index = 0; index < galleryItems.length; index += 1) {
           const item = galleryItems[index];
           const button = document.createElement('button');
           button.className = 'gallery-thumbnail';
